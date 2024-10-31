@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-07-16T17:03:08.235+02:00</fileDate>
+    <fileDate>2024-10-24T10:31:41.587+02:00</fileDate>
     <voterTotal>10000</voterTotal>
   </header>
   <contest>
@@ -3356,7 +3356,6 @@
     <authorization>
       <authorizationIdentification>516e2551-ee42-3401-9988-7dfebd0ac0c0</authorizationIdentification>
       <authorizationName>CH_Testurne1</authorizationName>
-      <authorizationAlias>516e2551-ee42-3401-9988-7dfebd0ac0c0</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -363376,5 +363375,5 @@
       </person>
     </voter>
   </register>
-  <signature>Q2YVbeeStpyhsn0pvPQHBj4aAhIUeLAMVLOzNZcO3Uo4WSJuVooxmX3lP8jf2paRotg2441JbGRmyUnOS2wWS2kL01AiNARVCzGTNdcJMoSA5ed9yaPPhGOzkQ6xNP5sGyXoUkOjm0ReILVVZZE8Z/GCs1d60VPle59pAN+R+W6XhY1rejizjFkAYolINIOE113cHcFqOl0PiKfFxkXa3/DTqMDd05iw0HJT5AnjWnFdNxIcFQD+jOQhMWw7V65/kF6gQnAW7ZM2TNz1kWEkbrf90mcWe22eunJcN145IUoXEDh45rwn8YG6OEgbW8m6UEwi2LomB3ASgSronkYanCHSxoKX7L7eqCHEVE40FHjVtkWUZqsnp+UIJAMA3ktUi6TIKaI+2nGKmQcSUNi7SSqDkehMD9vwGyMzulhMyvPvsnCoZfNc8031vhEEgS9RGy1cTjV6bn12+xH1PCatKstMdvuinxABlTnyYOuk2eO1aQrYMNUSogrkrRdoa3n5</signature>
+  <signature>SWxi9en62obslRtfla5KILz01cq9LM4BEQRQIm1VuSpNgTDbmSZzFP+bZHwvdTGQbuJBLYUVqW4sd+lKXqdXE/Do3M4eXAfZqjSmTQunpVyoPmw5+5CD/zFeU97ysf70BqEh64onOF1IFFWMV2dVc30On16mAvPlaLYgj3Sc+hOmcE5hgI4nLiEzhJVdnRu4FzBsuncZh7XfzTwVK4TRz2+4IK9BBfDe9vhh/lyeWdqFVS6BvzOriNdn7yHdD0xnu/oLIQKy5N1l1RHViwdWjwZH3winCMFSrB0c6EVwe7zr7XlfiyrSpiqbzzAPvsn4iZKohHs1xUqCfrFkR2Br/MLCyp4PLhxXksFod3zjT9/Z05cYp+/lEXaYqUBdPZEgN2LxEl/K2KknmlHt5zj+HmFIeJ9LHTiBH3khZDd+i9/Go2Jy7js+Rya6UbWe1qX53E35U2lKKOyGmd/ikX2PrKjPuxkkTGNBgBgczXseF86B99KnnzanA1C74XkYLoDZ</signature>
 </configuration>

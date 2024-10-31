@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-07-16T17:00:07.028+02:00</fileDate>
+    <fileDate>2024-10-24T10:29:30.982+02:00</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -3303,23 +3303,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -3775,7 +3775,6 @@
     <authorization>
       <authorizationIdentification>516e2551-ee42-3401-9988-7dfebd0ac0c0</authorizationIdentification>
       <authorizationName>CH_Testurne1</authorizationName>
-      <authorizationAlias>516e2551-ee42-3401-9988-7dfebd0ac0c0</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -3795,7 +3794,6 @@
     <authorization>
       <authorizationIdentification>ec1ce02e-9b9b-3756-8d99-5bfd68678f6b</authorizationIdentification>
       <authorizationName>CH_Testurne2</authorizationName>
-      <authorizationAlias>ec1ce02e-9b9b-3756-8d99-5bfd68678f6b</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -3826,7 +3824,6 @@
     <authorization>
       <authorizationIdentification>7228df42-9812-3434-a123-7af149a88672</authorizationIdentification>
       <authorizationName>CH_Testurne3</authorizationName>
-      <authorizationAlias>7228df42-9812-3434-a123-7af149a88672</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -3846,7 +3843,6 @@
     <authorization>
       <authorizationIdentification>88ac0932-b73a-3d2b-b04a-44a16176a5e9</authorizationIdentification>
       <authorizationName>CH_Testurne4</authorizationName>
-      <authorizationAlias>88ac0932-b73a-3d2b-b04a-44a16176a5e9</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -5457,5 +5453,5 @@
       </person>
     </voter>
   </register>
-  <signature>RWmskdEwbXJTKQgerVJhLjaqOXw9bDF2qH4Zoa1cJJJhayujQeOVRwwMrUBWffKY0cdky2kvsdT+BA0uJooDbi/2AwaiGh/FZoCAbW/v7N04x3LuZtpU6qZ4124BVYwIxnB7VPCnZJgqXQI3v6RH/HGU2sguBYzPvPNQNcHGKAKtap3O5g6WlvXh28etro9JywlbC0yQ+7HXy8lDkxIcKlUY651+rFDo8Q03pmbX9dk4gNdjTyPRWm8i8axZoyLzAyPTg6xO2ovUci1d9G0JVfQ7aES8W2VpY9stYnlOvOWGa6eBv9MWAJbiTkqNPwcVPRDo9Og712F6hutyA48fYtbGvKE9ahh2Jh4mv2H9BDzeFYHJydMZCDj90mBrLHfYndf0PYkrWbZqhT8hCBrG1B9g0Xctt97udCa/HHAHFSGJf4hedsLoOTCDAFAIGgAQ5fFJIMly1MonrNnTjZJ+dTBE2Iswtt0hH3RvAIHx1V1jbSleugIEtR6GAAlynYn5</signature>
+  <signature>g4mmpGJTm4Ve2zam7LOiGySr/LuXqZvyovCaQ7IizstilW5b08rF4jZ2n2Y0W7as9k8CTdHFm8iYY2Qn4M1S2Wvk7ggf+PxQN7Fgl85d5mm8OqARfoOIpg8XdoUzhjZvu1FcG/kjdVxMEL+dzRrACHoE6euY+a543p9D3fr1/w1sFoqXIgDKVy1AE8tMP55/WFjJjGKa/LhErP67fbbw/MgWDYps7urBIeuuX8mYTVK82nKpdFvtbLr8lXPmWHqAIeUD4N+MoHTTN5DPTZURHF4WnunYLk1QVg2wC+CHqVDHSuR4mT0e4o1UsyqRhHhR9WrL8tEyDUvcWLrCGSREYsyIxXC9prOLvrX41ZO/e4ezo70g64gG3QaKHLJoDs64+J9JWo50vIqQFGM5AEclfBH7FFMs0CBVnPoDgn0ZsXHde+/maVLkJ9Ru0rtgfbji8zDhmb14M5En4BmL3TJqFx2OVRry8rIzQ5D6+ccxEsbgR6FttAcvP7dJ4n5dFWw5</signature>
 </configuration>

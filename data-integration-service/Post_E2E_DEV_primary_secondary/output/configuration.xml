@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-07-16T17:04:38.882+02:00</fileDate>
+    <fileDate>2024-10-24T10:32:39.479+02:00</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -19,11 +19,11 @@
       </contestDescriptionInfo>
       <contestDescriptionInfo>
         <language>it</language>
-        <contestDescription>Esempio di elezione con elezione principale e secondaria</contestDescription>
+        <contestDescription>Esempio di elezione con elezione primaria e secondaria</contestDescription>
       </contestDescriptionInfo>
       <contestDescriptionInfo>
         <language>rm</language>
-        <contestDescription>Elecziun d'exempel cun elecziun principala ed accessorica</contestDescription>
+        <contestDescription>Elecziun d'exempel cun elecziun principala ed secundara</contestDescription>
       </contestDescriptionInfo>
     </contestDescription>
     <evotingFromDate>2023-12-06T07:00:00+01:00</evotingFromDate>
@@ -51,18 +51,18 @@
         </electionGroupDescriptionInfo>
         <electionGroupDescriptionInfo>
           <language>fr</language>
-          <electionGroupDescriptionShort>Election principale et élection secondaire</electionGroupDescriptionShort>
-          <electionGroupDescription>Exemple d'élection avec élection principale et élection secondaire</electionGroupDescription>
+          <electionGroupDescriptionShort>Election primaire et élection secondaire</electionGroupDescriptionShort>
+          <electionGroupDescription>Exemple d'élection avec élection primaire et élection secondaire</electionGroupDescription>
         </electionGroupDescriptionInfo>
         <electionGroupDescriptionInfo>
           <language>it</language>
-          <electionGroupDescriptionShort>Elezione principale e secondaria</electionGroupDescriptionShort>
-          <electionGroupDescription>Esempio di elezione con elezione principale e secondaria</electionGroupDescription>
+          <electionGroupDescriptionShort>Elezione primaria e secondaria</electionGroupDescriptionShort>
+          <electionGroupDescription>Esempio di elezione con elezione primaria e secondaria</electionGroupDescription>
         </electionGroupDescriptionInfo>
         <electionGroupDescriptionInfo>
           <language>rm</language>
           <electionGroupDescriptionShort>Elecziun principala ed accessorica</electionGroupDescriptionShort>
-          <electionGroupDescription>Elecziun d'exempel cun elecziun principala ed accessorica</electionGroupDescription>
+          <electionGroupDescription>Elecziun d'exempel cun elecziun principala ed secundara</electionGroupDescription>
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>1</electionGroupPosition>
@@ -1087,7 +1087,7 @@
             </occupationalTitleInfo>
           </occupationalTitle>
           <position>7</position>
-          <referenceOnPosition>7</referenceOnPosition>
+          <referenceOnPosition>11</referenceOnPosition>
           <partyAffiliation>
             <partyAffiliationInfo>
               <language>de</language>
@@ -1114,19 +1114,19 @@
           <displayCandidateLine1>
             <displayLineInfo>
               <language>de</language>
-              <displayLineText>7 XI Paul</displayLineText>
+              <displayLineText>11 XI Paul</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>fr</language>
-              <displayLineText>7 XI Paul</displayLineText>
+              <displayLineText>11 XI Paul</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>it</language>
-              <displayLineText>7 XI Paul</displayLineText>
+              <displayLineText>11 XI Paul</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>rm</language>
-              <displayLineText>7 XI Paul</displayLineText>
+              <displayLineText>11 XI Paul</displayLineText>
             </displayLineInfo>
           </displayCandidateLine1>
           <displayCandidateLine2>
@@ -1239,7 +1239,7 @@
             </occupationalTitleInfo>
           </occupationalTitle>
           <position>8</position>
-          <referenceOnPosition>8</referenceOnPosition>
+          <referenceOnPosition>12</referenceOnPosition>
           <partyAffiliation>
             <partyAffiliationInfo>
               <language>de</language>
@@ -1266,19 +1266,19 @@
           <displayCandidateLine1>
             <displayLineInfo>
               <language>de</language>
-              <displayLineText>8 XII Jeremias</displayLineText>
+              <displayLineText>12 XII Jeremias</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>fr</language>
-              <displayLineText>8 XII Jeremias</displayLineText>
+              <displayLineText>12 XII Jeremias</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>it</language>
-              <displayLineText>8 XII Jeremias</displayLineText>
+              <displayLineText>12 XII Jeremias</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>rm</language>
-              <displayLineText>8 XII Jeremias</displayLineText>
+              <displayLineText>12 XII Jeremias</displayLineText>
             </displayLineInfo>
           </displayCandidateLine1>
           <displayCandidateLine2>
@@ -1481,23 +1481,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -1507,23 +1507,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -1533,23 +1533,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -1559,23 +1559,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -1585,23 +1585,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -1613,15 +1613,15 @@
           <electionRulesExplanation>
             <displayLineInfo>
               <language>de</language>
-              <displayLineText>Wählen Sie eine(n) der Kandidat(inn)en aus der Hauptwahl</displayLineText>
+              <displayLineText>Wählen Sie eine Kandidatin oder einen Kandidaten aus der Hauptwahl</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>fr</language>
-              <displayLineText>Choisissez un(e) des candidat(e)s de l'élection principale</displayLineText>
+              <displayLineText>Choisissez une candidate ou un candidate de l'élection primaire</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>it</language>
-              <displayLineText>Scegliere uno dei candidati delle elezioni principali</displayLineText>
+              <displayLineText>Scegliere uno dei candidati delle elezioni primaria</displayLineText>
             </displayLineInfo>
             <displayLineInfo>
               <language>rm</language>
@@ -2425,23 +2425,23 @@
           <returnCodeWriteInDescriptionInfo>
             <positionText>
               <language>de</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Nicht genannte Person</positionTextShort>
+              <positionTextLong>Nicht genannte Person</positionTextLong>
             </positionText>
             <positionText>
               <language>fr</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Vote manuscrit</positionTextShort>
+              <positionTextLong>Vote manuscrit</positionTextLong>
             </positionText>
             <positionText>
               <language>it</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posizione write-in</positionTextShort>
+              <positionTextLong>Posizione write-in</positionTextLong>
             </positionText>
             <positionText>
               <language>rm</language>
-              <positionTextShort>Return Code Write-In description</positionTextShort>
-              <positionTextLong>Return Code Write-In description</positionTextLong>
+              <positionTextShort>Posiziun per agiuntar candidats</positionTextShort>
+              <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
         </writeInCandidate>
@@ -2452,7 +2452,6 @@
     <authorization>
       <authorizationIdentification>db10f39d-a0c8-3692-a984-f81f9203f555</authorizationIdentification>
       <authorizationName>CH_Testurne1</authorizationName>
-      <authorizationAlias>db10f39d-a0c8-3692-a984-f81f9203f555</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -2472,7 +2471,6 @@
     <authorization>
       <authorizationIdentification>8ac4e5dc-f643-330c-b919-ed6c685fec52</authorizationIdentification>
       <authorizationName>CH_Testurne2</authorizationName>
-      <authorizationAlias>8ac4e5dc-f643-330c-b919-ed6c685fec52</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -2492,7 +2490,6 @@
     <authorization>
       <authorizationIdentification>7228df42-9812-3434-a123-7af149a88672</authorizationIdentification>
       <authorizationName>CH_Testurne3</authorizationName>
-      <authorizationAlias>7228df42-9812-3434-a123-7af149a88672</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -2512,7 +2509,6 @@
     <authorization>
       <authorizationIdentification>50c0b461-93a0-33fb-82b7-d55d1d5423dc</authorizationIdentification>
       <authorizationName>CH_Testurne4</authorizationName>
-      <authorizationAlias>50c0b461-93a0-33fb-82b7-d55d1d5423dc</authorizationAlias>
       <authorizationTest>true</authorizationTest>
       <authorizationFromDate>2023-12-06T07:00:00+01:00</authorizationFromDate>
       <authorizationToDate>2027-11-25T23:00:00+01:00</authorizationToDate>
@@ -4123,5 +4119,5 @@
       </person>
     </voter>
   </register>
-  <signature>hzA2LZ/lMwehtc/i6dkdsCgxaH+9GakPqN8q948bXQPlZ+Y7EhXjp6nrlgKrPfauBOGHJWhYnNIqoBxGjeQxvL+BbUnAZx0a8Yl9aFHHvsbcFXCCErKmnvWdho2geuyGKsU1AyMcSAcwelE182USrSyB8Xchn5Ef2dVWKOiaecq59p0b71ZCvUGbiVxrfCznhV9VCoibDZd151Fi/VlgSftLK0UmJumz8dnPUyTJLwHiwhlk3Fo44vzHBtk9PxgMhjgMQC0UWiKsGEO/VExariQGtovo1+ox1vfasr1/1Y2IIQWIRlIMz+YJEE3BnnAnw6ODL6m7DKl8AyrfxLIKE/gnNU4RAeAQyd685oldefYyWoRx5GEqiIvP73lK8WhrIMQHzbP/NJwhto+FJpjn2W2xQFZ4EN+/gBcG7B06o3qfVjPXBDE3LIRRBflj2ITiAKqqEMtF01Bq+eDsXopPFOU1IC4mu25NShbT2+yPJSnu9Bj3OA+7Iy/UcCIr8MwD</signature>
+  <signature>CK1pqO5AZGD4HUKMkH3efjJ5+iURCwgcoIdstViczZArJncakui1YEXYDxNzDDkbWhASTYETdD1a21a2BVWGukvBPuOlPQfoQf4AnlGIvQ4iEJjtAJIOytjB+c7tXOtl80+p3B8MOn08pDMJJkUH6CXz3lAohjnylXzQCm67iHcU4Pnh/b5jJAPcFHUERSfNdEayi+nXfyy/EdbDzfGgVtz20r2ZJqWVDont9lLuiiDXudUcHy5HhodKeaiAIkLLEB972NBCNZV9BF4AuGvKMosuN6nkNXKCk3zHuiBUU4S+neu6hIuO46k95996zTUc+EOUTiY7sXy8KN5xoj2WgooeCM/xUF80sfdF+JRiJNd71a7mu/hCsgnWxXbaHR9y5dwLbTu4GCCz3r/SX2ol2aQ0OHbB5Q0F5MeB0CPvVLfVk3l1wywdG2O9M0fHxbiB0t6W1bP/ss520auMXdRXSV/PMxseTXHSGHl3mLcb34iHiS/V5hIwg3yRSeuZGIGQ</signature>
 </configuration>
