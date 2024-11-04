@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-10-24T10:29:30.982+02:00</fileDate>
+    <fileDate>2024-10-31T15:53:40.698+01:00</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -5453,5 +5453,5 @@
       </person>
     </voter>
   </register>
-  <signature>g4mmpGJTm4Ve2zam7LOiGySr/LuXqZvyovCaQ7IizstilW5b08rF4jZ2n2Y0W7as9k8CTdHFm8iYY2Qn4M1S2Wvk7ggf+PxQN7Fgl85d5mm8OqARfoOIpg8XdoUzhjZvu1FcG/kjdVxMEL+dzRrACHoE6euY+a543p9D3fr1/w1sFoqXIgDKVy1AE8tMP55/WFjJjGKa/LhErP67fbbw/MgWDYps7urBIeuuX8mYTVK82nKpdFvtbLr8lXPmWHqAIeUD4N+MoHTTN5DPTZURHF4WnunYLk1QVg2wC+CHqVDHSuR4mT0e4o1UsyqRhHhR9WrL8tEyDUvcWLrCGSREYsyIxXC9prOLvrX41ZO/e4ezo70g64gG3QaKHLJoDs64+J9JWo50vIqQFGM5AEclfBH7FFMs0CBVnPoDgn0ZsXHde+/maVLkJ9Ru0rtgfbji8zDhmb14M5En4BmL3TJqFx2OVRry8rIzQ5D6+ccxEsbgR6FttAcvP7dJ4n5dFWw5</signature>
+  <signature>ORDPBFqx1W3NlUW2ghhf6+e9V0okB4roLxxXrUbVmzr5dkgBG3O/1c5gEOCSqNyOXvJ+aihigSQS24fiiZvCqzBjohljrZ1QqpD/ipdR4C3rQsOgByn94sIOzI0Q/fkkTdPq1jmOR9MI6+fkh2/bdTJuChSLiHZFJicKjX4VAN3xCZ+s5Q8/HiOXJ3EwoMcWBTIl9axb9xuv0J9d+tCDbc/lSFmGxX2EFxk/aOCTcw1VME/LwEaW4PwbQGMPK6VK3Gad3mMSYQmZdTflNcQj/qZOrNurrHHn46poiKPgxpi1Yqw18rJwR5JKNgLbq19lutLZMHSxcOWXTfHIATVYYxVYu5dMMk8CN65cM6VdxQ0yIUMzxvux5UWGwFS+scFCsw4LAgBkq+tPO/aY9IT1j+q8Iehi3MsRFTnKhF+UFbiCDc8NNzijpUnC4i+od0s68/x3ylW7KbPtwB7XS/934PRmSUVlACpR6ezeF5VNjKU9uMLC35YAruUCkCSFZOuw</signature>
 </configuration>
