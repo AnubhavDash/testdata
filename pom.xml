@@ -7,6 +7,7 @@
     <artifactId>testdata</artifactId>
     <version>1.5.0.0-SNAPSHOT</version>
     <name>testdata</name>
+    <packaging>pom</packaging>
 
     <build>
         <plugins>
