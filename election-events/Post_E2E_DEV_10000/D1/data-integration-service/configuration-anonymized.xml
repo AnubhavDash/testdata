@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-11-08T15:06:14.759+01:00</fileDate>
+    <fileDate>2024-12-11T16:41:52.300+01:00</fileDate>
     <voterTotal>10000</voterTotal>
   </header>
   <contest>
@@ -41,7 +41,7 @@
       <keyName>birthDate</keyName>
     </extendedAuthenticationKeys>
     <electionGroupBallot>
-      <electionGroupIdentification>nrw_test</electionGroupIdentification>
+      <electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</electionGroupIdentification>
       <domainOfInfluence>doid-ch1-mu</domainOfInfluence>
       <electionGroupDescription>
         <electionGroupDescriptionInfo>
@@ -123425,5 +123425,5 @@
       <voterType>SWISSRESIDENT</voterType>
     </voter>
   </register>
-  <signature>BF939GnGXObEvo6wdvVRZenBH4qbMPJpvcQ38X8V/O1f3+Bnv5Z24cL6MpC/gjREwYm5lWdTzKMV/awRD662er8HxfT1W+Tib01NS+vgT1H06v6kbwQaM3hwhBHCUFH5kDAbL9haUDrOrEmHSSLbNgBWi9iEIikE9b5PCWZcdEb2Ix+mTPxpBprt4EmcU5eHpTUg0ux9nwcOZW15pxoRsyzb7XNEWXNyXcwZQrqsIjSYDsGwlrKgag9UVPfRAvb82oFer72EfsC5VUuTNbv2TvNWf6YBX4pInOX8c21KWRMA+dfB304dMk6etMy9DeozM6eS7jnTVMWs4mLWE/MDGTE5isAtE+HGY6rJ39kX8nNO4ldC1EQv1HJoBz6EFz7ZBuhD5ZkkcNorNARq65qc/q+a4WmwFQgFPw4Kv0gJYhQF6hQiTyyt5kH+6RFdsDiS6BHS5ggUD5vaMmwMYGWv6TXktAThwiXOAtuTwh1X2WIXPydgwZMGwDgRl3crW7HA</signature>
+  <signature>ECDyshobFReAtyyn4VQqNhb/d7g2ErepDlvaFbI4QPRky1AwzrE6bpmy2YSNHkJ4d7YK75RSJFt2Ck1wrccAhuPPtDYjiAe8Nf/WlYhO165mFpqYpDpjK7OtapcBwablr6IK2MzPO8wYtBKn6QymGZr69jjJoUA4rTxpzBDfHXXgqJ0Lct3B8Ys6Xh0lqIypwfaj1vTZX4jXhFHAke7fMESj5mAhSrcr1C/FU+nErrQKFnQ78M+J6brHwLO2KKl4LDBWjCn76KYK76r+w1Sim0iy8ogKFA7y0suL7e0/Ijic/WCpbV3Vw8NTFIlzZ22ZjWKreG70CZ4DTK5/GEJbcXGLBUXGgckv4TXahaiaz3NGsIUcw+nTX9ddFbvCTMH9EXCYp7KuPJmn8D0TWGxbLqyPOuFXDNNEKRSIYA3tUR4XwtBkj9ncOQe7uCCy0cAWIZ9gzx5y0pc45gLCwW/iinjs4QX+eMzvLFU0Knjrzy+znsfWI3NSw1iU00czxFFM</signature>
 </configuration>
