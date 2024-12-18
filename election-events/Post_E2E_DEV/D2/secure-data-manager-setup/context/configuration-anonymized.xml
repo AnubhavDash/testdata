@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-11-12T16:27:14.017+01:00</fileDate>
+    <fileDate>2024-12-11T16:39:49.112+01:00</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -41,7 +41,7 @@
       <keyName>birthDate</keyName>
     </extendedAuthenticationKeys>
     <electionGroupBallot>
-      <electionGroupIdentification>nrw_test</electionGroupIdentification>
+      <electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</electionGroupIdentification>
       <domainOfInfluence>doid-ch1-mu</domainOfInfluence>
       <electionGroupDescription>
         <electionGroupDescriptionInfo>
@@ -2956,7 +2956,7 @@
       </electionInformation>
     </electionGroupBallot>
     <electionGroupBallot>
-      <electionGroupIdentification>majorz_test</electionGroupIdentification>
+      <electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</electionGroupIdentification>
       <domainOfInfluence>doid-ct1-mu</domainOfInfluence>
       <electionGroupDescription>
         <electionGroupDescriptionInfo>
@@ -4381,5 +4381,5 @@
       <voterType>SWISSABROAD</voterType>
     </voter>
   </register>
-  <signature>Ipk8mR5rBJAbsQXP8V+VFDBPbDY69tqFpQlXaA6aI0Jh1KCxACv97DnbIBdlf7PWkeaRwhq7Gdu8AqEhmu6gHIANVIWJ2pqyys5q9biyuIBy15LFYwDObzLZe7fFlViRuNdARypziVqkzEQqgo8vLFsGA5DP/5INMXNp/Z6y9l2Ga41DdFDHboADxKwVmHhCDJtp+dTYyrer0MY/g/u8BipLxMxI98ACNgc3o1sfWYht8xtjjnlZu/7XCXiJcA65A8vwxwyQEzF+t4TM4z4NvUfDSwqvOAD2QELuzXFbqXUmGNrKI5q/2/PRRpr7ibHNq4B5y4TqoxS63cHVRwG8p1ZU4+JpTLnNg7Z1Akub6klfIxdyMyhUoshhXsqxOEKs6KkTdfHctnOpmoLnPwVYF+5zvyc5DDtfEm/J/4cOvp/+LUuKbrVfM7gIMKbVLlZTCU7J2DIY28dmdKoGRy8n0cpNAcqFNzJDP3fWDa13k8UANxJcxbLnFZPt7IVNzyB9</signature>
+  <signature>kIeWvxjULNwltRrxpKHdwDlTwVFYFBYjyqQnZd1OBMs4MfRwzlN4Jwr0njfSGCV2kcxeykE3ADbm/MHRzNOL7V5Qnnbo0w3nEFqCs96y/I9USJAtGOvlHN2vIjQI/gGN65iDUxbSIFVE2ftnI8om8PBIAn33pkLh6B3vVBs9ttOB/6jceMjK4KZXgTjW/vXUNCOVxbrIIAgiM1/G4XFkKduR6YSRVyTq14JK4FLowKoHBsY9bAfep/5xTvjpUJlAPne6RTvPECLjhKb6wjuAs5Xlo6sZx8q9r72zbzGjf8AdZH1ZLNEjEahjXLoVuxzJBrGG/3/v9kFLDGQQaeqOLI/xYrf16yGMKbuED3vuE96dPQNuVTr7ItLhrt94A9MjnXCri9A9sx1GuabOqJJITuFkOU9DKPRFQEY6ckjplcRm6a2DVdpSZzuGpehZbTavvAfggRkJ1x9m0DqD1BXpmx2fTStLxYEo6S2UqqZdJY1yB92w2DQNpifbxVMDH6py</signature>
 </configuration>
