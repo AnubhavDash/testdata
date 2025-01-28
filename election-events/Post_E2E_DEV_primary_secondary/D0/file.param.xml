@@ -2,9 +2,9 @@
 <parameter xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.evoting.ch/xmlns/parameter/5" xsi:schemaLocation="http://www.evoting.ch/xmlns/parameter/5">
 	<contest>
 		<defaultLanguage>de</defaultLanguage>
-		<evotingFromDate>2023-12-06T07:00:00+01:00</evotingFromDate>
-		<evotingToDate>2027-11-25T23:00:00+01:00</evotingToDate>
-		<evotingTestBallotBoxesFromDate>2023-12-06T07:00:00+01:00</evotingTestBallotBoxesFromDate>
+		<evotingFromDate>2023-12-06T07:00:00</evotingFromDate>
+		<evotingToDate>2027-11-25T23:00:00</evotingToDate>
+		<evotingTestBallotBoxesFromDate>2023-12-06T07:00:00</evotingTestBallotBoxesFromDate>
 		<electoralBoard>
 			<electoralBoardIdentification>Post_Primary_Secondary</electoralBoardIdentification>
 			<electoralBoardName>Post_Primary_Secondary</electoralBoardName>
