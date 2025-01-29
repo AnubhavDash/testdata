@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2025-01-27T11:17:35</fileDate>
+    <fileDate>2025-01-29T09:06:33</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -3299,8 +3299,8 @@
             </emptyPositionTextInfo>
           </emptyPosition>
         </emptyList>
-        <writeInCandidate>
-          <writeInCandidateIdentification>f71ffce9-78c9-3621-895b-aebcc0849ad1</writeInCandidateIdentification>
+        <writeInPosition>
+          <writeInPositionIdentification>f71ffce9-78c9-3621-895b-aebcc0849ad1</writeInPositionIdentification>
           <position>1</position>
           <returnCodeWriteInDescriptionInfo>
             <positionText>
@@ -3324,7 +3324,7 @@
               <positionTextLong>Posiziun per agiuntar candidats</positionTextLong>
             </positionText>
           </returnCodeWriteInDescriptionInfo>
-        </writeInCandidate>
+        </writeInPosition>
       </electionInformation>
     </electionGroupBallot>
     <voteInformation>
@@ -4381,5 +4381,5 @@
       <voterType>SWISSABROAD</voterType>
     </voter>
   </register>
-  <signature>gDfaDQ0r2XKj9nBFuoF/vC4DiwRuaXXKJjjZog/dvRvh4xeeGlVJLPqpjoAMMIzzJ9zlNbDu4pM4ZtzaHdc5uWj63lE6AVvASj83XGiNVPXtG6OFVaQtxNugpLRy6NQWUKgP0BHFhWYuqANOtdQpiyFJytzxsAz+DEIQC8WLeOyWVWVzx3OUJQYjAcuo2Hnfsd+QWl3eViq6jxrmt/bdJ5IArB/5HwRCafgsbAQmtZoC0AaWkVL7JPy75CaNMYnyI3mIWS170SPXj+/FYwe1tzN4c5QoEFd8YbYYlC+U/TjERNWTmmjfJvOSiNHn+Sz5VCC8hyklD4O1S9dpdlzrstwk7XdZ1VR8x1PPQONpnZ2jGEYtinO1iGJ//x8W7Jy8kMQNZsMXuIHpRoRJYq+SbN4kCpClImxQmFrtLDVgTQRgDOCieJxndiJX4xIF4h9z+v3U0gU/s4VvlZ5Eku3PhbyfSti5nqtgGPg5kveKTGjfsQxYuW0oJVFsxH6c34TX</signature>
+  <signature>MLO17ue4cwHm4QXbVfNMDEX9IPFcGcbX6vkeBAGeTvyluXMbkWKgnIg1ytrscTJle1Sv6peNfax8TZ0oIoS08JFcrmYklM4WpEXbcIT79ZLlSB+jvShfya4SH6cQZ01MyCl7ah464fe5XIIb8YGYG29OdjBvPAsFyaI70+5fZTyEQ07A8cnV/j1u720tSXiUQTpw61DHOAQTzCcRTsgIn0l3eaECDTJdtJznDqEIKoup9v+w02GRDigDH8lwSk6TCvjaL2NjRaye7l1cSimehO1HsaQLLSxC4UqB+gvZ0Lfu48NLdYkaI8mW0+q0B4C7j0ul1aiTVKR82EI91EAluhsf5aZQNYuU2Hwom7o9tKVVxVeE1RUy75ed3cpnT6uLB08wgWgL4QQasIC+hH1J2Wx0gXF+MYJrYltHbjqH97ow7zQ/wzY4e3As1/raTL8AK0o3ydcMDj8ermNHE8BJSagKSqLLhRtnX3yzaEJG1wyv5Rb9SD5c5hVDpf0dd0HD</signature>
 </configuration>
