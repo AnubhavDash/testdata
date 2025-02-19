@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2025-01-31T17:02:11</fileDate>
+    <fileDate>2025-02-19T14:28:35</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -5464,5 +5464,5 @@
       </person>
     </voter>
   </register>
-  <signature>hB2RdoHJrwiqhOnhFKuTdTrOADllrbQQaKXVC1WCXn1W6iHi9ohZOn7y51xvhHV+YqgzG7KKRVP/1WarcBgDiH0QfikkQ2Cv5YNjsVOM6HuY+sQvKelFLcbjZOx+QDMOsHEnjjHlcQ+vk5ISYuf0xDZ3bJdSPkEI0UBhqMX4lYiXiWND/9V+K7QUxqPsAPWDVZw34RamEc2rEWJj0o2lQrsFP1f5epyPA14fBY7yUQN2HxLUbXUUY9a8R3+m115xXSLvIopQv/NUrFiVlUmJ/Ax2mSN0eyKO8LW7CiJ77f/9w4c07v9nFxSg29J3x/k6hhs397DdiAZBGCob3gimNnn/hUmssqt2PoMAM+9G9GgLYTOEsoL6yxj1cMTE+Ek8rdAoDUM4DWWpKHW/juiNW0T2i8H55qf3001h7C+bT2bp43zDSAmZXVxFE09wTBHHbd8FGGebbGXFcMX6afEaEichOKMuAEX1/RXMygZ/CJt0R3G+5AEwXwEOEM/CPA+V</signature>
+  <signature>S/p+lTv9KD2M1GDdaOjmAllfhkA5UNzxpMCldGJHKuhfrXQN3CokgRpo9PNgdQKGjYryCcfchoeV+6jEM6pMCQ97dJPQe3GL2sWN7OotISWAhb7ZRVTkegQ7qyzi9l877Wedx7g5t5mlnePq8xg5mz/ht7yK3BZMe1KJcuscpEpEYQzxo8gnMhI+HE1O6sYqYkV6V6fugukl6xbM+UQuTCTaWdjOpf9JC1JI7Xgkh1ntVX8rq7UqbswVJluVex3ctQPB6rlcflrlf6yaz6Bm0aGwryR/QM5EyUZFyBBnstQvmN75ixFAMrWl6yNfdPKehlkQW1Bb+ZsUgQsisLcHqw7Gt1Y0/71HOHZI9v+ndyisdMtP8fN4SPG7o9me+Pp9hrghInDUrjvpiFhqn9kux60hT0pvXOxyevXmuGdn2FPujWBHoHKJVRDdi4ggg0UGtRXFEvqZ0Vqq/Tw4SKybiTQmXkRw2nHVV9nvno0GWnA6hhuf5E2AQuJuxmbNSgWS</signature>
 </configuration>

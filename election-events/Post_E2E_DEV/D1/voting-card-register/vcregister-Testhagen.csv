@@ -1,6 +1,6 @@
 ﻿voterId;name;address;municipality;countryCode;blank1;municipalityId;birthdate;votingCardId;status;modification
-"300001";"Nachname 1 Testurne 3 Unspezifisch";"Strasse 1";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"2D9FA098D332BD3D0DA054A13ECA37FA";"";""
-"300002";"Nachname 2 Testurne 3 Unspezifisch";"Strasse 2";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"C13973AB843814BE5A40DBA13ECA37FA";"";""
-"300003";"Nachname 3 Testurne 3 Unspezifisch";"Strasse 3";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"1BAEEA0B971A0520B51550A13ECA37FA";"";""
-"300004";"Nachname 4 Testurne 3 Unspezifisch";"Strasse 4";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"EAA89BF1DA637BBF49827EA13ECA37FA";"";""
-"300005";"Nachname 5 Testurne 3 Unspezifisch";"Strasse 5";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"CCBD3CD7FDF18F5FB580A9A13ECA37FA";"";""
+"300001";"Nachname 1 Testurne 3 Unspezifisch";"Strasse 1";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"EADB69BA6C2AFBD4BD1188A13ECA37FA";"";""
+"300002";"Nachname 2 Testurne 3 Unspezifisch";"Strasse 2";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"2ADAF976B8A0F1D7668EAAA13ECA37FA";"";""
+"300003";"Nachname 3 Testurne 3 Unspezifisch";"Strasse 3";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"ADE7009FB4884721DAB578A13ECA37FA";"";""
+"300004";"Nachname 4 Testurne 3 Unspezifisch";"Strasse 4";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"F545F77958F6A958B536C3A13ECA37FA";"";""
+"300005";"Nachname 5 Testurne 3 Unspezifisch";"Strasse 5";"1111 Testhagen";"AD";"";"3333";"1944-06-01";"4F99B38CFBD5B861FB7A6BA13ECA37FA";"";""
