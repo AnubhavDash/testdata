@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-04-04T14:10:55</config:fileDate>
+    <config:fileDate>2025-04-07T14:39:25</config:fileDate>
     <config:voterTotal>1000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -152,6 +152,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>1</config:position>
           <config:referenceOnPosition>01a.01</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -263,6 +264,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>2</config:position>
           <config:referenceOnPosition>01a.02</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -374,6 +376,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>3</config:position>
           <config:referenceOnPosition>01a.03</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -485,6 +488,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>4</config:position>
           <config:referenceOnPosition>01a.04</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -596,6 +600,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>5</config:position>
           <config:referenceOnPosition>01a.05</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -689,6 +694,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>6</config:position>
           <config:referenceOnPosition>01a.06</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -782,6 +788,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>7</config:position>
           <config:referenceOnPosition>02a.01</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -893,6 +900,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>8</config:position>
           <config:referenceOnPosition>02a.02</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -986,6 +994,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>9</config:position>
           <config:referenceOnPosition>02a.03</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1061,6 +1070,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>10</config:position>
           <config:referenceOnPosition>02a.04</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1136,6 +1146,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>11</config:position>
           <config:referenceOnPosition>02a.05</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1211,6 +1222,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>12</config:position>
           <config:referenceOnPosition>02a.06</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1286,6 +1298,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>13</config:position>
           <config:referenceOnPosition>10.01</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1379,6 +1392,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>14</config:position>
           <config:referenceOnPosition>03a.01</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1490,6 +1504,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>15</config:position>
           <config:referenceOnPosition>03a.02</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1583,6 +1598,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>16</config:position>
           <config:referenceOnPosition>03a.03</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1658,6 +1674,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>17</config:position>
           <config:referenceOnPosition>03a.04</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1733,6 +1750,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>18</config:position>
           <config:referenceOnPosition>03a.05</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1808,6 +1826,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>19</config:position>
           <config:referenceOnPosition>03a.06</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -1883,6 +1902,7 @@
           <config:swiss>
             <config:origin>?</config:origin>
           </config:swiss>
+          <config:position>20</config:position>
           <config:referenceOnPosition>10.02</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
           <config:displayCandidateLine1>
@@ -15872,10 +15892,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>pfkW2efZox6ONeizPbT6ZZQPGzb6C6NW36uJD+punaY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Y3tGepSccoVK6mVG5tDgEghRQ+sby9KL5Gy26JQHF/HdGEoqee0SzXbZ1IHh1DbmC/6SmaXxF/rA&#13;
-b3y0/ZG684Nnc+WFav31xb357Crhb33n90XDOt2WZ/RelVnnA2yIq7GhGn+UtQjlHOtlIX5fyJoP&#13;
-8kPWi90nkX3cBf2MTVbVFSLyQJZ7rY1n8Vn62pPdNHsOCkbhdf6r3jPT8c4GP/X65EXZceBwW18R&#13;
-G9pVIlNi0KiCWdJEm61WUvN8o7VD2mP8XkU+gGlZR8YU34K5ti3PAgWu7RlOG9G8O6klW0uSlJry&#13;
-fsQJcQYcJ3jpDCBj4YGaHXY9zKrxGLJ9zW+20JOFR0EZOgv3mFzLVfLu6EMKmFrb4mPMYBNvwxfZ&#13;
-DkYWN0wgm4HVBzusNvzBCi9AXvpdePCSap47RYL9G96jnQLRfz07KCchnIo23bETTBoc0vbNQkNN&#13;
-5cvxB+AHm1XGjtAonwAC619iOYGek/epZ1CO4U7yAgc8tyi9DC34mX/S</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>D/RIpM/rjWUKR5sGMTKvJySafx0zHecNKVNah0qG6wA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>W53zdpNIAZ9dRM7OA/PoFTwpNwlm1IOgBzWiNyyUJXhpgleeUw/t15n9SD529e5y/tR0mtIZAP5R&#13;
+d7GafGpDBzYd5Et2JUjb4ii+lv9agFrpgH0npkXQ3+A8c8MoSzNKlE2xdVETL+sdz9Knm7n8RJC/&#13;
+JQ077b6u72b89T/MjDjjdNYLMqK+5Gh5aAdzAcXs7jxg+pdPDecSAJoUKzmo8SN+VhVyvRw78GfR&#13;
+xgXIn7T8npecGR/wMoLt5HmM38YxYNdAuLcU/sGfxOJnP6Xv2+CNud7pJmqLuqWjiLIBW43Nc7hT&#13;
+N0c/PIQPaCv3oyNT/R8qs55rbB2W1WU9Og6txRxwkB1bUc72nZK9xeinIohIrSfopXAjkuLI8vRW&#13;
+iYIA1H+oPAalGgsG0GApAH5TAWrtluCn1WX7Vf4jzNtLt/Z0jJaNhguSLMlQN7rUmYC+BImCmUE+&#13;
+jQ2sILbocv5ECQaJ/8jsGuEx2V36yL5TZQHXpsb3DO9UOxwqLa8ghNSz</ds:SignatureValue></ds:Signature></config:configuration>
