@@ -15,124 +15,118 @@
         }
     },
     "translatePlaceholders": {
-        "en": {
-            "logo_title": "Swiss Post",
-            "voting_card_1": "card 1",
-            "voting_card_2": "card 2",
-            "voting_card_3": "card 3",
-            "voting_card_4": "card 4",
-            "voting_card_5": "card 5",
-            "voting_card_6": "card 6",
-            "support": "the [support team](mailto:en@support.ch)",
-            "voting_card_remark_1": "There you can also obtain the voting materials for postal voting or voting at the ballot box.",
-            "voting_card_remark_2": "You can obtain the voting materials for postal voting or voting at the ballot box from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>.",
-            "voting_card_remark_3": "As long as you have not entered the confirmation code, you can cancel the electronic voting process and instead vote by mail or at the polling station. You can obtain the voting material for postal voting or voting at the polling station from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>."
+        "logo_title": {
+            "EN": "Swiss Post",
+            "DE": "Die Post",
+            "FR": "La Poste",
+            "IT": "La Posta",
+            "RM": "La Posta"
         },
-        "de": {
-            "logo_title": "Die Post",
-            "voting_card_1": "Stimmrechtsausweis",
-            "voting_card_2": "dem Stimmrechtsausweis",
-            "voting_card_3": "Dieser Stimmrechtsausweis",
-            "voting_card_4": "der Stimmrechtsausweis",
-            "voting_card_5": "Ihr Stimmrechtsausweis",
-            "voting_card_6": "Karte 6",
-            "support": "das Supportteam (evoting@post.ch)",
-            "voting_card_remark_1": "",
-            "voting_card_remark_2": "",
-            "voting_card_remark_3": ""
+        "voting_card_1": {
+            "EN": "card 1",
+            "DE": "Stimmrechtsausweis",
+            "FR": "carte de vote",
+            "IT": "carta 1",
+            "RM": "**Karte 1"
         },
-        "fr": {
-            "logo_title": "La Poste",
-            "voting_card_1": "carte de vote",
-            "voting_card_2": "la carte de vote",
-            "voting_card_3": "Cette carte de vote",
-            "voting_card_4": "la carte de vote",
-            "voting_card_5": "Votre carte de vote",
-            "voting_card_6": "la",
-            "support": "l’équipe d’assistance (evoting@post.ch)",
-            "voting_card_remark_1": "",
-            "voting_card_remark_2": "",
-            "voting_card_remark_3": ""
+        "voting_card_2": {
+            "EN": "card 2",
+            "DE": "dem Stimmrechtsausweis",
+            "FR": "la carte de vote",
+            "IT": "carta 2",
+            "RM": "**Karte 2"
         },
-        "it": {
-            "logo_title": "La Posta",
-            "voting_card_1": "carta 1",
-            "voting_card_2": "carta 2",
-            "voting_card_3": "carta 3",
-            "voting_card_4": "carta 4",
-            "voting_card_5": "carta 5",
-            "voting_card_6": "carta 6",
-            "support": "l’assistenza (evoting@post.ch)",
-            "voting_card_remark_1": "",
-            "voting_card_remark_2": "",
-            "voting_card_remark_3": ""
+        "voting_card_3": {
+            "EN": "card 3",
+            "DE": "Dieser Stimmrechtsausweis",
+            "FR": "Cette carte de vote",
+            "IT": "carta 3",
+            "RM": "**Karte 3"
         },
-        "rm": {
-            "logo_title": "La Posta",
-            "voting_card_1": "**Karte 1",
-            "voting_card_2": "**Karte 2",
-            "voting_card_3": "**Karte 3",
-            "voting_card_4": "**Karte 4",
-            "voting_card_5": "**Karte 5",
-            "voting_card_6": "**Karte 6",
-            "support": "il team da support (evoting@post.ch)",
-            "voting_card_remark_1": "",
-            "voting_card_remark_2": "",
-            "voting_card_remark_3": ""
+        "voting_card_4": {
+            "EN": "card 4",
+            "DE": "der Stimmrechtsausweis",
+            "FR": "la carte de vote",
+            "IT": "carta 4",
+            "RM": "**Karte 4"
+        },
+        "voting_card_5": {
+            "EN": "card 5",
+            "DE": "Ihr Stimmrechtsausweis",
+            "FR": "Votre carte de vote",
+            "IT": "carta 5",
+            "RM": "**Karte 5"
+        },
+        "voting_card_6": {
+            "EN": "card 6",
+            "DE": "Karte 6",
+            "FR": "la",
+            "IT": "carta 6",
+            "RM": "**Karte 6"
+        },
+        "support": {
+            "EN": "the [support team](mailto:en@support.ch)",
+            "DE": "das Supportteam (evoting@post.ch)",
+            "FR": "l’équipe d’assistance (evoting@post.ch)",
+            "IT": "l’assistenza (evoting@post.ch)",
+            "RM": "il team da support (evoting@post.ch)"
+        },
+        "voting_card_remark_1": {
+            "EN": "There you can also obtain the voting materials for postal voting or voting at the ballot box.",
+            "DE": "",
+            "FR": "",
+            "IT": "",
+            "RM": ""
+        },
+        "voting_card_remark_2": {
+            "EN": "You can obtain the voting materials for postal voting or voting at the ballot box from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>.",
+            "DE": "",
+            "FR": "",
+            "IT": "",
+            "RM": ""
+        },
+        "voting_card_remark_3": {
+            "EN": "As long as you have not entered the confirmation code, you can cancel the electronic voting process and instead vote by mail or at the polling station. You can obtain the voting material for postal voting or voting at the polling station from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>.",
+            "DE": "",
+            "FR": "",
+            "IT": "",
+            "RM": ""
         }
     },
     "additionalLegalTerms": {
-        "de": {
-            "stepper": "Gesetzliche Bestimmungen",
-            "mainTitle": "Gesetzliche Bestimmungen",
-            "sections": [
-                {
-                    "sectionTitle": "Teilnahme an der elektronischen Stimmabgabe",
-                    "terms": [
-                        "Mit der elektronischen Abgabe Ihrer Stimme nehmen Sie am Urnengang teil, wie wenn Sie Ihre Stimme brieflich oder persönlich abgeben."
-                    ],
-                    "confirm": "Ich gebe meine Stimme elektronisch ab."
-                }
-            ]
+        "mainTitle": {
+            "DE": "Gesetzliche Bestimmungen",
+            "FR": "Dispositions pénales",
+            "IT": "Disposizioni di legge",
+            "RM": "Disposiziuns legalas",
+            "EN": "Explanations and legal regulations"
         },
-        "fr": {
-            "stepper": "Dispositions pénales",
-            "mainTitle": "Dispositions pénales",
-            "sections": [
-                {
-                    "sectionTitle": "Participation au vote électronique",
-                    "terms": [
-                        "En soumettant électroniquement votre vote, vous participez au scrutin comme si vous votiez par correspondance ou à l’urne."
-                    ],
-                    "confirm": "Je soumets mon vote électroniquement."
+        "sections": [
+            {
+                "sectionTitle": {
+                    "DE": "Teilnahme an der elektronischen Stimmabgabe",
+                    "FR": "Participation au vote électronique",
+                    "IT": "Partecipazione al voto elettronico",
+                    "RM": "Participaziun a la votaziun electronica",
+                    "EN": "Participation in electronic voting"
+                },
+                "terms": [
+                    {
+                        "DE": "Mit der elektronischen Abgabe Ihrer Stimme nehmen Sie am Urnengang teil, wie wenn Sie Ihre Stimme brieflich oder persönlich abgeben.",
+                        "FR": "En soumettant électroniquement votre vote, vous participez au scrutin comme si vous votiez par correspondance ou à l’urne.",
+                        "IT": "Con la consegna elettronica del vostro voto, partecipate alla votazione come se votaste per corrispondenza o di persona.",
+                        "RM": "Cun dar giu Vossa vusch sin via electronica participais Vus a la votaziun/elecziun, sco sche Vus votassas per correspundenza u a l’urna.",
+                        "EN": "By electronically submitting your vote, you participate in the vote as if you were voting by mail or in person."
+                    }
+                ],
+                "confirm": {
+                    "DE": "Ich gebe meine Stimme elektronisch ab.",
+                    "FR": "Je soumets mon vote électroniquement.",
+                    "IT": "Esprimo il mio voto elettronicamente.",
+                    "RM": "Jau votesch sin via electronica.",
+                    "EN": "I cast my vote electronically."
                 }
-            ]
-        },
-        "it": {
-            "stepper": "Disposizioni di legge",
-            "mainTitle": "Disposizioni di legge",
-            "sections": [
-                {
-                    "sectionTitle": "Partecipazione al voto elettronico",
-                    "terms": [
-                        "Con la consegna elettronica del vostro voto, partecipate alla votazione come se votaste per corrispondenza o di persona."
-                    ],
-                    "confirm": "Esprimo il mio voto elettronicamente."
-                }
-            ]
-        },
-        "rm": {
-            "stepper": "Disposiziuns legalas",
-            "mainTitle": "Disposiziuns legalas",
-            "sections": [
-                {
-                    "sectionTitle": "Participaziun a la votaziun electronica",
-                    "terms": [
-                        "Cun dar giu Vossa vusch sin via electronica participais Vus a la votaziun/elecziun, sco sche Vus votassas per correspundenza u a l’urna."
-                    ],
-                    "confirm": "Jau votesch sin via electronica."
-                }
-            ]
-        }
+            }
+        ]
     }
 }
