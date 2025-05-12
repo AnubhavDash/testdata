@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-04-07T14:37:41</config:fileDate>
+    <config:fileDate>2025-05-09T11:53:15</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -2782,13 +2782,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2808,13 +2808,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2834,13 +2834,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2860,13 +2860,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2886,13 +2886,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2912,13 +2912,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -3307,13 +3307,13 @@
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nominativo selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nominativo selezionato</config:positionTextLong>
+                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
+                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Nagin num selecziunà</config:positionTextShort>
-                <config:positionTextLong>Nagin num selecziunà</config:positionTextLong>
+                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
+                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -5483,10 +5483,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>IGFEyKzuhNmXa1Zq/7eDmr1ks9TEgjwVH05MOCn4Gl4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>WJ+IM3Hn1NqxtUJON7wardPgPKWTFyFnsJ6KSlk9crRbSfOK6SCR/PhaQ5xjX7XMarP4GpNx88kP&#13;
-0djTxYG+RoYJK/v6dluJar+gx74eEJnM6QXe1rVAkydiJieFuQpNH/QR9FORkq10dD2k76CZLSS8&#13;
-wCorTAiv/5MiuxTg3tTxlaOBu1R4PoWPSdSpOWuMLOGPxTjXc15TsQnAM3/42ALg1uFy2fS6S3zr&#13;
-O6LCgip1S7IjGc0dhjRk9pAui4aA7jgsqcFW4Fpqj94vteXDTeLKjx/Evb6ZenKvIZ2HrAFFz0LH&#13;
-ZVEuoDGyKjudxK9ex4ecW6bmX6l28+7eWQoQWoV2xEX2hus9pHVEFb2wb214IyzCfkZjhZBHy/ay&#13;
-I6LttvJk+ipzbP6SIeFEM0FE/YJbeevjj9MCSd3+U83CnC51MAmqsbJ+qsc5nnkq4WGcTvFtRHPw&#13;
-LXWeU1syujno/5L5Sb/ZRlXDs2q0feEDwnyCONdEwK7/dvGiEnCl4aJx</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8szQ3JzdxWYPce8C1DKQIGXQXlu7UeGy3KriLelzSAY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>LTZMJXb+YY5OJ4qvkewYA0C7afE96sb2+vv8nrFau2xt5Jf8b/lBryhDxSLy4zItVER2M0J9ie2z&#13;
+8iwPa+7mjU4p7suy+UnVQlfpJnYZCFdcvy4JcTQh9edKwF6Dgq8EMhA0bkSj/Jwg8h+jEVKFq3KW&#13;
+sci7rQm0iSRPPLH5LppN+c92rege01TrDbzR4A59oCIbNDlAPGssArxWgVOJ/BCdw6fz1AB5TVDK&#13;
++X1zb4bFvUFu/OKlpW3eyqRGM67SXYezhaRgrPRbVPO/PhTlARjEpGeH5ut5PP+HvSHlR7abVUYH&#13;
+/rSI+bf+TaXtiYJHV64DBa8tHy7jmArj8pfFJlgutJkDN4EDgZftpVZQKOb8miwNrwqo2Nh9nCY2&#13;
+isAqDIOr12AAoECWRDl4F+nIl4tzA6CsZMeCvm1RDjU0vBkNuuWnYHeZPjOaAv6LM2UYAZaxXqlL&#13;
+YwnD1j+hAhqrsS8ezZelw54DigDrtvYM1zeDL4PVNKRSc2VrlS6md5Ux</ds:SignatureValue></ds:Signature></config:configuration>
