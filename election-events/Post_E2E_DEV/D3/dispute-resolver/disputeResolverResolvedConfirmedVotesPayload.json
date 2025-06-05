@@ -1,0 +1,98 @@
+{
+	"electionEventId": "31D7BBB0C16C423EC1328475874F017E",
+	"resolvedConfirmedVotes": [
+		{
+			"verificationCardId": "11A51842A42159B34606624073BFF034",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"NTf7KbghOtbd0LWRKNgFAuK0yLOJOhgYnoDkyBbCztI=",
+				"s6/PR4+7RkIOaqQkictr0900WIjKt0CosZPXhnooGdc=",
+				"7dUG5GdPQ4bUXb1//wIlClw5+eplqdGD0G+0UizXPFw=",
+				"ofyNW0binuhsLlctx2HQG3HwlJdNwA5Ky2paLesHfbs="
+			]
+		},
+		{
+			"verificationCardId": "1551506018DC6FE134A3905E6B8E3680",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"E4hY0UHV46iRz5xciHfqfd09Hg4D76bWbt1CKzfyBRI=",
+				"aLMd8RJCT6Ni5Ez3pDE2DEAmuT+nXRkCSXHpgYkzRJA=",
+				"KD+sjJcUUwfYv7zkU9N2Q0GrkRvqWELy8GHwDYgRAfI=",
+				"hO7DcGeRDRU6nGtc+Ja1TXEWsLE1F9+BFliSsSuK1YQ="
+			]
+		},
+		{
+			"verificationCardId": "1939C60F6B9D76F3D4FBB0D8AD9BF423",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"ZBPcDe/w0lWX/Mtqa+eQ7OomUPSBSjjjwiFtlf3cz3o=",
+				"oyapp5gqjEEVKsBZehMw12VDbz7Vd4fyef3TE9LfpMg=",
+				"0hFI1jjWSbFJPq6ShVaVpzrSla3pp6CCUVmVoAXiAjU=",
+				"WxekVvr5xMZ+9npYGt5wt4PSs9tVp/U16YP7omU8AUY="
+			]
+		},
+		{
+			"verificationCardId": "32700C8A067C4C406A5ACE06D711B13B",
+			"verificationCardSetId": "71120C400FA3FC1AFD2DB032EC8DFA43",
+			"hashedLongVoteCastReturnCodeShares": [
+				"YBtAsS5demLL+A9tcaZOJ4uviLOrY9hGEk/NvIbthL8=",
+				"HUXKrcgqpSr/ms9qlhTUvM/lVwWj6RBPD+lf9m4TMUs=",
+				"pRP38DdHrQwXnncFmFLlyXXYMwRSYpF3lMY36uvntuo=",
+				"QxZl1Mr87bYyrTkKLjMQ44y9HRjYIIhOewyXJdboonI="
+			]
+		},
+		{
+			"verificationCardId": "52AAE26BD1BDB6A16C256C52D3A05B7D",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"3yFNdXwrPx8i9or7MN2YqMsXC/8tU/l9RIwwpq8g5YQ=",
+				"ppplo1ZF5G9oX/Q75zPXPAG/O3uq1TZH4b9LnGjtC8o=",
+				"oPd4SAzP6O+qU000wlmU4VF/PIOJLy1X38Sc1JqSJ/A=",
+				"s49YWLDTLYykKwACgALCr6iDHdKjmir9u1vrKJuJKmE="
+			]
+		},
+		{
+			"verificationCardId": "571F547A95A93EF3285D7E7E83B7F65D",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"Ern3m9ZvqCRxhQQaB3I1EXnsu6+bDhXCuuztbzqyfVs=",
+				"nH6pvRpQFzal3KRVHpgtMtaHMDQEvhsdJ374ufKQ4Hk=",
+				"YFBz/hyQwITfQD4b8gU+549M0+JDbrwHszMt4/6gof8=",
+				"4sTUyNETmDuuhBmFb4uHCHjLviwqM/PWpd1DO1ZwTnc="
+			]
+		},
+		{
+			"verificationCardId": "75A133478E3617F96142EE383D920B27",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"sBpHqcafQOB7IWenFE/WCC2/POv1fHJE5AnrX8bbuOA=",
+				"o56pIKsNDa1eATRXCdMU5hJi/tXZu2Z6o6lfpb8qZ8Q=",
+				"cKKofH5ob+79ymQ/ykWY82w8laAiDrzZGZbrlOaRFkQ=",
+				"YZ5rONC5e0IVR921ghlVIll56Sc426sGXrFA8xTUmzg="
+			]
+		},
+		{
+			"verificationCardId": "8BB7835A7ADC363748949BCF91A71BCD",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"pY8ZqsQ1N9HWfO+UgugmuiNI1t9pPq24OCY7qQJEXCw=",
+				"pTU7On++9tafQ5nxh0tmtHY+HmLEBrLBld3PB44fLOc=",
+				"4k7XNCv1Hi/kvTfQrGvQV/RXQ/vNq5dmVxx56yrTfa0=",
+				"BDuBIjNLPse4NXoDhNs0CWzGUBuI6eLiPbnDebcOj2E="
+			]
+		},
+		{
+			"verificationCardId": "ABEFF50BE4A956F3413FFA55FF4114DE",
+			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"hashedLongVoteCastReturnCodeShares": [
+				"VMnh7lozpF3emEbsSSXZfxoaqMUeo5UBWjoIi4HUuQo=",
+				"SNsR3RVZAazBdQKJyCXSUDhiZtmKLtZM28jo8Xgj4Es=",
+				"AWcv2fvjEgk6sSZonFOYnPZUazAng9w9Rga8BbRs4kY=",
+				"CmdCdXkmq6Wps88TO/UKglX8C/Ak9NU5aN3Vd7/fZU8="
+			]
+		}
+	],
+	"signature": {
+		"signatureContents": "WLI0A258MbNPPHDI7CpO3dfu2HJcRoN/MYbxky8+1VfswWXRCYCnw1UeQYnfuaDsyDM0UzhZL07RwH6vWiXRIobGSm0Pjh8rXdhgAuxBHWCtCvfgU/keqNX+vAA7T9zxWgDlffE6cJ27PLmBpR2CKrxlbOwr1UkbiWnFWolwj2amMJtZXP/yrQ3uaV82oF8Bb6sUmuSD7GSWz13J9rLbnAAjfWX6mqwcq29vAC2wYSqa49DZa9IbZf6nqguJlX/K+gxttUwAx3//BRfVEpncGiXqGhgVGSnnKyaxucSbAlW6L8/ZaEYtiVcv2+2nb5WTWp5vCvT2TvQ/PMRcO7h4806eH/ps5IzHZX4dWkbqbsiUR1Rpnw58bihaanGSFTzLJtU3S3ajulP5RgQQjgag94mrn4ZpoipXtL0mXgt8zCIXgP5IHzFebiGpPMres0wPDw0v8e+KaeCyGfT7KEDyMBXIGZ04TvXP/uCliT+xUNKjI39KGXPmQJKptP35zqwN"
+	}
+}
